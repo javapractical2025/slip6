@@ -1,0 +1,32 @@
+Slip6- Q1) Write a program to display the Employee(Empid, Empname,
+Empdesignation, Empsal) information using toString().
+public class Slip6
+{
+int eid;
+String ename;
+String edesig;
+double salary;
+Slip6(int eid,String ename,String edesig,double salary)
+{
+this.eid=eid;
+this.ename=ename;
+this.edesig=edesig;
+this.salary=salary;
+
+}
+public String toString()
+{
+
+return &quot;Employee ID:&quot;+eid+ &quot;\t&quot; +&quot;Employee
+
+Name:&quot;+ename+ &quot;\t&quot;+ &quot;Employee
+Designation:&quot;+edesig+&quot;\t&quot;+&quot;Salary:&quot;+salary;
+
+}
+
+public static void main(String[] args)
+{
+Slip6 s=new Slip6(121,&quot;Rohan&quot;,&quot;Software Tester&quot;,800000);
+System.out.println(&quot;Employee Details Are:&quot;+s.toString());
+}
+}
